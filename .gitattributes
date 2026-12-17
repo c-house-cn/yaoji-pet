@@ -1,0 +1,6 @@
+* -text
+*.png binary
+*.jpg binary
+*.mask binary
+*.ico binary
+*.mp4 binary

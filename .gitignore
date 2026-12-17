@@ -1,0 +1,13 @@
+/便携版/
+/Bake.exe
+/Soil.exe
+/verify.log
+/probe.txt
+/look/
+*.pdb
+*.user
+*.part
+*.lnk
+*.tmp
+*.zip
+save-v1.txt
